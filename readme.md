@@ -1,4 +1,4 @@
-# LeetCode Interview Preparation Roadmap
+# LeetCode Interview Preparation Roadmap - last 6 months
 
 ## ⭐ Tier 1 (Must Do First) — Highest Frequency (100%)
 
